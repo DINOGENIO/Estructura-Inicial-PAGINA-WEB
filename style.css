@@ -1,0 +1,52 @@
+*{
+	box-sizing: border-box; /*Inicio de la configuración*/
+}/*AQUÍ ES EL CUERPO DEL ELEMENTO*/
+body{ 
+	font-family: "Times New Roman";
+	font-size: 15px;
+	color: skyblue;
+}
+p{
+	color: blanchedalmond;
+}
+dl{
+	color: blanchedalmond;
+}
+ul{
+	color: blanchedalmond;
+}
+img.imagen{
+	width: 200px;
+	height: 200px;
+}
+contacto{
+	height: 20px;
+	width: 20px;
+}
+
+header{
+	padding: 12px 0; /*margen interno*/
+	/*Su diferencia es donde realiza espaciado (padding el margen interno y margin es el margen externo)*/	
+	/*POSICIONAMIENTO
+	1. static: El elemento se coloca como aparece en el código
+	2. relative: Se posiciona en base a los márgenes del contenedor, siendo en los márgenes de afuera
+	3. absolute: Se posiciona sobre y debajo de cualquier elemento y en cualquier parte
+	4. fixed: Posiciona de forma fija 
+	5. sticky: Llega hasta que la posición sea pasada*/
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 2;
+	background-color: white;
+	width: 100%; 
+}
+header .container{ /*Container, se accede a él*/
+	display: flex; /*tipo de cuadro de renderizado de un elemento*/
+	/*el flex hace que se pueda controlar la posición, alineación, y distribución del diseño */
+	justify-content: space-between; /*Manejo de espacio entre ellos*/
+	align-items: center; /*Controla los elementos que todos lleguen al eje central*/
+	
+}
+nav{ /*La posición junto al texto*/
+	justify-content: center;
+}
